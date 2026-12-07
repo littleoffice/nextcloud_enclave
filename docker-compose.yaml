@@ -1,6 +1,6 @@
 services:
   caddy:
-    image: docker.io/caddy/caddy:alpine@sha256:ef2ad799652965da62f0548e15e00ebcef221dd6f29623d3455df6273ca39f46
+    image: docker.io/caddy/caddy:alpine@sha256:b7729d78aa898df3ef50782b7102e77bc5e68c03c30bad937875c5d0e923fca2
     container_name: caddy
     depends_on:
       - nextcloud
@@ -31,7 +31,7 @@ services:
         max-file: "3"
 
   nextcloud:
-    image: docker.io/library/nextcloud:35-apache@sha256:786c102155d2717ba0f53a62b3fdd7a1354edc48e800b94dbe32294d9a5752a2
+    image: docker.io/library/nextcloud:35-apache@sha256:8b59ac6b521409e84ae084429f1cc9e4b381aa39d836ac38f7a03e9fb913fd9f
     container_name: nextcloud
     env_file: 
       - ./envs/nextcloud.env
@@ -68,7 +68,7 @@ services:
         max-file: "3"
 
   nextcloud-postgres:
-    image: cgr.dev/chainguard/postgres:latest@sha256:833bd9897f70176303e5a9347bdfb4596272176523b3d205dbad93e4adb62227
+    image: cgr.dev/chainguard/postgres:latest@sha256:300a6bee8272a94d890945cc1d3d2287b1c989cc035e38fdeb760cd429f46108
     container_name: nextcloud-postgres
     env_file: 
       - ./envs/nextcloud-postgres.env
@@ -98,7 +98,7 @@ services:
         max-file: "3"
 
   nextcloud-redis:
-    image: cgr.dev/chainguard/redis:latest@sha256:a09b265c2968a699b2434d212ad4e4cf550bf8bad32a8ed3a0935b8c805d24b8
+    image: cgr.dev/chainguard/redis:latest@sha256:2329d6b780f49c6ff7a1531e6cf7fb57be88bd8f90c867b2e9648a54d4671539
     container_name: nextcloud-redis
     networks:
       - nextcloud-redis
@@ -125,7 +125,7 @@ services:
         max-file: "3"
     
   euro-office-documentserver:
-    image: ghcr.io/euro-office/documentserver:latest@sha256:2fadc1b3dc99250d6576fc0c0f34349db6725b752b08e91db9831fbb803fc5c2
+    image: ghcr.io/euro-office/documentserver:latest@sha256:0f19cb676d48f85b826e199ac9e773ea12130f7d32bfc9a45e86aea320441b8a
     container_name: euro-office-documentserver
     env_file: 
       - ./envs/euro-office-documentserver.env
@@ -164,7 +164,7 @@ services:
         max-file: "3"
        
   euro-office-rabbitmq:
-    image: docker.io/rabbitmq:4@sha256:485319d42170eab53d8a030e1cc49d95e41f5d325479fa504736db8091981eb7
+    image: docker.io/rabbitmq:4@sha256:081a2fa04e33290157429b45fd6ec58ac4ed4007d7851fdc33d9d18f626699d7
     container_name: euro-office-rabbitmq
     env_file: 
       - ./envs/euro-office-rabbitmq.env
@@ -191,7 +191,7 @@ services:
         max-file: "3"
 
   euro-office-postgres:
-    image: cgr.dev/chainguard/postgres:latest@sha256:833bd9897f70176303e5a9347bdfb4596272176523b3d205dbad93e4adb62227
+    image: cgr.dev/chainguard/postgres:latest@sha256:300a6bee8272a94d890945cc1d3d2287b1c989cc035e38fdeb760cd429f46108
     container_name: euro-office-postgres
     env_file: 
       - ./envs/euro-office-postgres.env
@@ -219,7 +219,7 @@ services:
         max-file: "3"
 
   nextcloud-whiteboard:
-    image: ghcr.io/nextcloud-releases/whiteboard:stable@sha256:b60b7633f90d106ac6922f9bc27e1a1ca2442488b740fefdae4c812f34e9cebc
+    image: ghcr.io/nextcloud-releases/whiteboard:stable@sha256:7707215ccdec3e6ec9868e6fa8ecbc60512542fac50e716848ab347d5f440d30
     container_name: nextcloud-whiteboard
     env_file:
       - ./envs/nextcloud-whiteboard.env
