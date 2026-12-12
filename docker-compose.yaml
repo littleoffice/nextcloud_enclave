@@ -31,7 +31,7 @@ services:
         max-file: "3"
 
   nextcloud:
-    image: docker.io/library/nextcloud:35-apache@sha256:8b59ac6b521409e84ae084429f1cc9e4b381aa39d836ac38f7a03e9fb913fd9f
+    image: docker.io/library/nextcloud:35-apache@sha256:5431512180199cf20f008e51f364399d277f532ccbf1c61dec6ea4f98959d378
     container_name: nextcloud
     env_file: 
       - ./envs/nextcloud.env
@@ -68,7 +68,7 @@ services:
         max-file: "3"
 
   nextcloud-postgres:
-    image: cgr.dev/chainguard/postgres:latest@sha256:4b5e0683b9fd66c840608fb8411b8d45f91f14b4e796bb09019e54c6f5e0e336
+    image: cgr.dev/chainguard/postgres:latest@sha256:6b59ba754cab502a5804d19ef4ce62726f9884866ebc498608ed54ed9f8b73d7
     container_name: nextcloud-postgres
     env_file: 
       - ./envs/nextcloud-postgres.env
@@ -98,7 +98,7 @@ services:
         max-file: "3"
 
   nextcloud-redis:
-    image: cgr.dev/chainguard/redis:latest@sha256:e031217ab552d36be2555b04b0fcc9634b4ecf699cbef6cc13b4f27770af9417
+    image: cgr.dev/chainguard/redis:latest@sha256:7ebdef0c93bb402ce864574eec47c9e3db345bdcfd2c38f71dec63c8b3a7aa67
     container_name: nextcloud-redis
     networks:
       - nextcloud-redis
@@ -191,7 +191,7 @@ services:
         max-file: "3"
 
   euro-office-postgres:
-    image: cgr.dev/chainguard/postgres:latest@sha256:4b5e0683b9fd66c840608fb8411b8d45f91f14b4e796bb09019e54c6f5e0e336
+    image: cgr.dev/chainguard/postgres:latest@sha256:6b59ba754cab502a5804d19ef4ce62726f9884866ebc498608ed54ed9f8b73d7
     container_name: euro-office-postgres
     env_file: 
       - ./envs/euro-office-postgres.env
