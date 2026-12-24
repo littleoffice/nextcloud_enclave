@@ -98,7 +98,7 @@ services:
         max-file: "3"
 
   nextcloud-redis:
-    image: cgr.dev/chainguard/redis:latest@sha256:0a683d9714eb9e8ad7eca7392ed9d1eca9f5d33a8244073b6e6d8e3f985c89e2
+    image: cgr.dev/chainguard/redis:latest@sha256:70bf27d99acd0fb7a4713487430dc2cfc696499ae2937400ac51f5b3a9675c3f
     container_name: nextcloud-redis
     networks:
       - nextcloud-redis
